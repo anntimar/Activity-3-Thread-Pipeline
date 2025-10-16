@@ -1,0 +1,20 @@
+menu "Atividade 3 - Opções de Validação"
+
+config AT3_TEMP_MIN_C
+    int "Temperatura mínima aceitável (°C)"
+    default 18
+
+config AT3_TEMP_MAX_C
+    int "Temperatura máxima aceitável (°C)"
+    default 30
+
+config AT3_HUM_MIN_PCT
+    int "Umidade mínima aceitável (%)"
+    default 40
+
+config AT3_HUM_MAX_PCT
+    int "Umidade máxima aceitável (%)"
+    default 70
+
+endmenu
+osource "$ZEPHYR_BASE/Kconfig.zephyr"
